@@ -1,5 +1,5 @@
-Meta.DisplayName=EFT - Fika Mod
-Meta.Description=Dedicated Escape from Tarkov co-op server using SPT 4.1+ and the Fika Server Mod
+Meta.DisplayName=Tarkov (Fika Mod) 4.1.0+
+Meta.Description=Tarkov Dedicated Server using SPT v4.1.0+ and the Fika Server Mod
 Meta.OS=Windows, Linux
 Meta.AarchSupport=NotSupported
 Meta.Arch=x86_64
@@ -27,7 +27,7 @@ Meta.BreakingReleaseNotes=
 Meta.AppConfigId=d6c693ca-ac07-401f-b327-9a3e818127c8
 Meta.ImportableExtensions=[]
 Meta.AppIsMultiIPAware=False
-App.DisplayName=EFT - Fika Mod
+App.DisplayName=Tarkov
 App.RootDir=./tarkov/
 App.BaseDirectory=./tarkov/server/
 App.SteamWorkshopDownloadLocation=

@@ -4,7 +4,7 @@ Templates for AMP. Straight vibe coding over here. If stuff broke, ask for fix a
 
 | Files | Server target | Notes |
 |---|---|---|
-| `tarkov-fika-4-1.*` | SPT 4.1.x + Fika 2.4 | "EFT - Fika Mod" — Windows/Linux, x86_64 only |
+| `tarkov-fika-4-1.*` | SPT 4.1.x + Fika 2.4 | "Tarkov (Fika Mod) 4.1.0+" — Windows/Linux, x86_64 only |
 | `tarkov-fika-5-0.*` | SPT 5.0.x + Fika 3.0 | "Tarkov (Fika Mod) 5.0.0+" — Windows/Linux, x86_64 + ARM64 |
 
 ## Version separation
